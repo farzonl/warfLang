@@ -1,0 +1,2 @@
+// Lines: 13.71% (3298/24050) Regions: 23.18%
+a = 0; b = 4; value = 0; c = 0; while (c < 5) { if ((5 == value)) { value &= b }; c += 1 }; value &= 10; let value = (3 & 7); let n = (255 / (7 & 4)); (a * +(5))

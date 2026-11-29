@@ -1,0 +1,2 @@
+// Lines: 28.26% (1421/5028) Regions: 30.26%
+a = 5; b = 3; value = 0; index = 0; while (index < 2) { if ((42 == value)) { value -= 255 } else { value -= value }; index += 1 }; for (z = 0; z < 1; z += 1) { index = 0; while (index < 5) { b |= 0; index += 1 } }; function clamp(x, y) { return (4 ^ 2); return 4 } clamp(((-2 ^ +5) ^ (b |= 10)), (10 ^ a)); { index = 0; while (index < 1) { value |= 10; index += 1 } }; (value & (b /= b))

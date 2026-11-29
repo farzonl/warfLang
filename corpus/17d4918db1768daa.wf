@@ -1,0 +1,2 @@
+// Lines: 11.12% (559/5028) Regions: 13.45%
+function fact (n: number)

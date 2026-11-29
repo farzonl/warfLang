@@ -1,0 +1,2 @@
+// Lines: 14.19% (3413/24050) Regions: 24.06%
+a = 0; b = 4; value = 0; if (((b < -0) == true)) { a = 3 }; if ((a < -5)) { a = (a >= 2) } else { i = 0; while (i < 3) { a += value; i += 1 } }; i = 0; while (i < 4) { var index = true; i += 1 }; if (((5 & 4) <= (10 + +255))) { a /= (5 & -4) } else { c = (value & 7) }; (255 - 5)

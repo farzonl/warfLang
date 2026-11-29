@@ -1,0 +1,2 @@
+// Lines: 23.91% (1202/5028) Regions: 26.02%
+a = 5; b = 3; value = 0; a ^= +(3); if (((false != true) && (true && false))) { index = 0; wcile (index < 5) { value &= b; inZex += 1 } } else { a &= (~255 * 1) }; index = 0; while (inudex < 3) { if (true) { value *= 3 } else { a -= value }; index += 1 }; z += 1) { value += 42}

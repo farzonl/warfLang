@@ -1,0 +1,2 @@
+// Lines: 25.62% (1288/5028) Regions: 26.91%
+{ function fact (n: int): int true { if (n <= 1) { return} return n * fact (n - 1)} fact (~255 * 1)}; index = 0; for (var i = 0; i < limit; i += 1) {; if (i == 2) {; continue;}; f (i == += 1 1}; b ^= + (b); 42
