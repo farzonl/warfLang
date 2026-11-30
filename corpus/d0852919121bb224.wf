@@ -1,0 +1,2 @@
+// Lines: 14.63% (3518/24050) Regions: 24.43%
+a = 2; b = 4; value = 0; for (index = 0; index < 4; index += 1) { let value = (2 - 7) }; if (false) { { a |= +255 } } else { if ((true != true)) { b = 7 } else { value |= value } }; value = (a - (7 | ~42)); if (((true != false) == (false || false))) { for (z = 0; z < 4; z += 1) { value /= 3 } } else { if (!(false)) { value = 5 } else { b /= b } }; (a ^ a)

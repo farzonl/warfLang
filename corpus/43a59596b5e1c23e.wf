@@ -1,0 +1,2 @@
+// Lines: 12.41% (2984/24050) Regions: 21.54%
+a = 5; b = 3; value = 0; if (((42 <= 1) == (b <= 255))) { var n = (1 - 0) } else { if ((2 != b)) { value |= 255 } else { value += 1 } }; 3

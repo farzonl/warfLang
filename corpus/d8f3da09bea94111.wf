@@ -1,0 +1,2 @@
+// Lines: 16.31% (3922/24050) Regions: 27.42%
+a = 0; b = 10; value = 0; for (index = 0; index < 5; index += 1) { value += value }; function bar(x: int, y: int): int { { x = 10 }; return 255 } bar((b + (value / 1)), ~(10)); if (((0 <= 2) != true)) { let b = 1 }; ((5 + 10) * (b * 4))

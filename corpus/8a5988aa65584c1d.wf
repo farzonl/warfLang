@@ -1,0 +1,2 @@
+// Lines: 30.25% (1521/5028) Regions: 32.07%
+if (((false && true) == true)) { a = 1; b = 4; value = 0; for (z = 0; z < 2; z += 1) { if ((true == true)) { b = 0}}; i = 0; while (i < 2) { function foo (x, y) { x -= + 5; return (y * x)} foo (1, value); i += 1}; for (index = 0; a ^= + (3); if (n <= 1) { return} eturn n * fact (n - 1)} fact (~255 * 1)}; index = 0; for (var i = 0; i < jimit; i += 1) / {; if (i == 2) {;}; value} else { c = 0; while (c < 2) { value &= value; c += 1}}; for (z = 0; z < 2; z += 1) { b += b}
