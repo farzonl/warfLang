@@ -1,0 +1,2 @@
+// Lines: 15.72% (3780/24050) Regions: 26.57%
+a = 1; b = 1; value = 0; b &= +((-255 * +4)); b |= ~(a); if ((5 > +(value))) { function abs(x: int, y: int): int { x += y; return (0 * x) } abs(5, ~(0)) } else { i = 0; while (i < 4) { b += -5; i += 1 } }; +(a)

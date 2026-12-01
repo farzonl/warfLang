@@ -1,0 +1,2 @@
+// Lines: 21.14% (1063/5028) Regions: 24.08%
+a = 2; b = 3; value = 0; { b ^= -5 }; value = ((7 ^ 42) - (value = 1)); c = (4 / 4); var index = (-(value) | (value / b)); ((+7 & index) | (index &= 2))

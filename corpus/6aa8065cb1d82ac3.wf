@@ -1,0 +1,2 @@
+// Lines: 27.80% (1398/5028) Regions: 29.84%
+a = 1; b = 1; value = 0; function bar(x: int, y: int): int { y = (y / 7); return (4 & x) } bar(((0 + 5) * (value += 0)), 0); var c = b; for (index = 0; index < 2; index += 1) { function max(x: int, y: int): int { y -= 7; return 1 } max((2 & 42), 1) }; ((10 - 4) & (4 + c))
