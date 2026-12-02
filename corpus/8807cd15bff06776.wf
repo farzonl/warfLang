@@ -1,0 +1,2 @@
+// Lines: 21.48% (1080/5028) Regions: 23.32%
+a = 5; b = 10; value = 0; c = 0; while (c < 2) { if ((true || true)) { value /= ~; 42

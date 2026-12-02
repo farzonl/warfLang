@@ -1,0 +1,2 @@
+// Lines: 18.50% (930/5028) Regions: 20.76%
+if (true) { function fib (n: int): int { if (n <= 1) { return n} return fib (n - 1) + fib (n -); 42

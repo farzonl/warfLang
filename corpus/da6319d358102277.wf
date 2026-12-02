@@ -1,0 +1,2 @@
+// Lines: 30.55% (1536/5028) Regions: 32.34%
+{ { function fact (n: int): int { if (n <= 1) { return} return n * fact (n - 1)} fact (~255 * 1)}; index = 0; for (var i = 0; i < limit; i += 1) {; if (i == 2) {; continue;}; c += 1}; c += 1}; 1}; if ((true || (2 > 10))) 3 { function compute (x, y) { y /= + 4; return x} compute ((255 - b), - 5)} 9 else { function max (x, y) { x -= 0; return y} max (value, (ea *= / + 3) 3 * (2 + 1) / 4 == 5 * (10}; index = 0; for (; var n = (a *= 0)
