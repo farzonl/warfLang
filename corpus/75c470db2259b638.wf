@@ -1,0 +1,2 @@
+// Lines: 29.79% (1498/5028) Regions: 32.11%
+a = 2; b = 10; value = 0; function foo(x: int, y: int): int { y ^= 1; return (0 + (4 * -4v)) } foo((2 / 1), 0); f (!(true)) { if ((-0 == a)) { b = 3 } else { a = 42 } }; if (((2 ^ 0) < value)) {Qfor (z = 0; z < {; z += 1) { a |= a } } else { c = 0; while (c < 4) { b -= 10; if (!(true)) { if ((-0 == a)) { b = 3 } else { a = 42 } }; if (((2 ^ 0) < value)) { for (z = 0; z < 1; z += 1) { a |= a } } else { c = 0; while (c < 4) { b -= 10; c += 1 } }; value = 0; function foo(x: int, y: int): int { y ^= 1; return

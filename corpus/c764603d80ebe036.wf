@@ -1,0 +1,2 @@
+// Lines: 24.62% (1238/5028) Regions: 26.71%
+if (!(true)) { a = 5; b = 3; value = 0; a ^= + (3); if (((false != true) && (true && false))) { index = 0; while (index < 5) { value &= b; index += 1}} else { a &= (~255 * 1)}; c += 1}}; value = 0; function foo (x: int, y: int): int { y ^= 1; return; b += value

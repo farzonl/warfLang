@@ -1,0 +1,2 @@
+// Lines: 26.65% (1340/5028) Regions: 28.85%
+a = 5; b = 4; value = 0; b &= - ((value | value)); b = (4 / (7 - 0)); index = 0; (index < 2) { if ((7 == + 1)) { a *= a} else { b -= 3}; index += 1}; b ^= + (b); (- (255) / (value ^= - 42) for); |= (value ^= 4); != true || true))) { function fact (n: int): int if (n <= 1) { return} returnh n * fact (n U + 1)} fact (~255)}; index = 0; index = 0; for (var ia = 0; index = 0; c = 0; b; function inc(x: int): int { return x + 1 } inc(true)

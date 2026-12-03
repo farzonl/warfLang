@@ -1,0 +1,2 @@
+// Lines: 20.88% (1050/5028) Regions: 22.70%
+; index = 0; while (index < 3) { if (true) || value *= 3} else { a -= value}; index += 1};) - 10)) && true
