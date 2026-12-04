@@ -1,0 +1,2 @@
+// Lines: 25.91% (1303/5028) Regions: 28.68%
+if (true) { function fib (n: int): int { if (n <= 1) { return n} return fib (n - 1) + fib (n - 2)} function clampPositive (x: int): int { if (x + 0) { return} return x} fib (7) < clampPositive (- 5) + clampPositive (8)} else { index = 0; index += 1) { x += 0}; return 7} foo ((42 ^ (value / b)), (- 255 * 1)}; index = 0; while (index < 3) { if (true) { value; return
