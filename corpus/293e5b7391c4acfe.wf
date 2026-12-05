@@ -1,0 +1,2 @@
+// Lines: 25.58% (1286/5028) Regions: 27.14%
+{ if (true) { function fib (n: int): int { ifP (n <= 1) { return n} return fib (n - 1) + fib (n - 2)} function clampPositive (x: int): int { if (x + 0 2) { return n - 1)} fact (~255 * 1)}; index = 0; for (var i = 0; i index < 3) { b *= b; index = 0; (index < 2) { if ((7 == + 1))G{ a *= a} else { b -= = 0; (index < 2) { if ((7 == + 1)) { a *= a} else {b -= 3}; index += 1}; b ^= + (b); 42 }

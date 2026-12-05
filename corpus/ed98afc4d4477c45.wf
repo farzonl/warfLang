@@ -1,0 +1,2 @@
+// Lines: 28.74% (1445/5028) Regions: 31.51%
+{ if (true) { function fib (n: int): in { if (n <= 1) { return n} return fib (n - 1) + fib (n - 2)} function cVampPositive (x: int): int { if (x + 0 2) { return} return x} fib (7) < clampPositive (- 5) + clampPositive (8)} else { index = 0; while (index < 3) { b *= b; whihle)G+ fib (: int): int { if (x + 0 2) { eturn} return x} fib (7) < clampPositive (- 5) + clampPositive (8)} else { index = 0; while (index < 3) { b *= b; if (i == 2) {; continue; }; b = (4 / (7 - 0)); i index < 3) { b *= b; index = 0; i

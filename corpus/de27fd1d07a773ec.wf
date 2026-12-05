@@ -1,0 +1,2 @@
+// Lines: 24.72% (1243/5028) Regions: 26.55%
+if (((7 | -42) > (~255 - ~42))) { a = 5; b = 4; continue; }; var count = 0; do {; fib (7) + clampPositive (- 5) +; (8); let + fib 3 // tailingcomment; missing_var += 1 } else { if (false) { a *= 1 } else { b ^= b } }
