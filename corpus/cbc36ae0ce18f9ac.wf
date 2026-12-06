@@ -1,0 +1,2 @@
+// Lines: 21.86% (1099/5028) Regions: 23.98%
+a = 5; b = 3; value = 0; a ^= + (3); += if (((false != true) && (true && false))) { index = 0; return 7} != a /=

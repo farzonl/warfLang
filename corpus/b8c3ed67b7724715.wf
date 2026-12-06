@@ -1,0 +1,2 @@
+// Lines: 12.38% (2978/24050) Regions: 21.44%
+a = 5; b = 10; value = 0; index = 0; while (index < 5) { let b = (+3 + -4); index += 1 }; a

@@ -1,0 +1,2 @@
+// Lines: 29.75% (1496/5028) Regions: 31.78%
+a = 5; b = 4; value = 0; i = 0; while (i < 1) { let index = -(a); i += 1 }; z = ((5 < a) && false); if (((value > 1) != (0 >= 255))) { z = value } else { function bar(x, y) { x /= x; return (1 + 2) } bar(-(3), (z & a)) }; (-3 * (-2 / z))
