@@ -1,0 +1,2 @@
+// Lines: 14.89% (3581/24050) Regions: 25.34%
+a = 1; b = 1; value = 0; let z = a; c = 0; while (c < 4) { c = 0; while (c < 4) { b += b; c += 1}; c += 1}; index = 0; while (index < 4) { a += 2; index += 1}; + (+ (2)); function foo (x: int, y: int): int { x *= 0; return + (255)} foo (+ (10), 4)

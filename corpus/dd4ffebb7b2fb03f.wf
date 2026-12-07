@@ -1,0 +1,2 @@
+// Lines: 24.66% (1240/5028) Regions: 27.24%
+a = 5; b = 4; value = 0; b &= - ((value | value)); b = (}; return 7} foo ((42 ^ (value * b)), (- (255) / (val7e ^= - 42))); value = 0; function foo (x: int, y: int): int { for (index = 0; index < 2; index s += 1 /=
