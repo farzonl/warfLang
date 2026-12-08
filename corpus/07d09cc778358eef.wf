@@ -1,0 +1,2 @@
+// Lines: 16.37% (823/5028) Regions: 18.75%
+a = 5 for; b = 3; value = 0; b *= a; != a /=

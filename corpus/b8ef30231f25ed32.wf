@@ -1,0 +1,2 @@
+// Lines: 25.95% (1305/5028) Regions: 28.45%
+{ a = 5; b = 4; value = 0; b &= - ((value | value)); 2 a ^= + (3); if (((false != true) && (true false))) { index = 0; b = 3; value =; a ^= + a *=; function max(x, y) { y &= 2; return +(y) } max((a &= a), (-5 + 5))

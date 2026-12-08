@@ -1,0 +1,2 @@
+// Lines: 12.22% (2940/24050) Regions: 20.92%
+a = 1; a = 5; b = 3; value = 0; b *= a; var y = b; value -= ((3 | value) * (7 ^ y)); y; if ((false && true)) { b -= b}

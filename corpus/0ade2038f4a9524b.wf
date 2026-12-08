@@ -1,0 +1,2 @@
+// Lines: 23.91% (1202/5028) Regions: 25.66%
+{ a = 5; b = 4; value = 0; var x = ((0 | 42) + + (b)); if (((false == true) != (value == 7))) 3 { var x = 4} else { index = 0; while (index < 3) { x ^= 2 a /=

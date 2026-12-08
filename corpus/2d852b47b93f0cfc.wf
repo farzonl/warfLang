@@ -1,0 +1,2 @@
+// Lines: 17.23% (4143/24050) Regions: 28.62%
+a = 2; b = 4; value = 0; var x = (true == true); for (z = 0; z < 5; z += 1) { if (!(true)) { a ^= 2 } else { b *= 4 } }; index = 0; while (index < 5) { index = +(+4); index += 1 }; function clamp(x: int, y: int): int { value = (255 / 3); return ~((2 ^ +2)) } clamp(4, 255); ((value & -10) * (3 + a))

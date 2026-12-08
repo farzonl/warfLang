@@ -1,0 +1,2 @@
+// Lines: 14.21% (3417/24050) Regions: 24.12%
+a = 5; b = 4; value = 0; var x = ((0 | 42) + +(b)); if (((false == true) != (value == 7))) { var x = 4 } else { index = 0; while (index < 3) { x ^= 2; index += 1 } }; let y = (x / (-10 | 10)); a = (3 + -42); 5
