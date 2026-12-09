@@ -1,0 +1,2 @@
+// Lines: 18.20% (915/5028) Regions: 20.36%
+if (((- 4 & 10) <= - (+ {))) 2 != 42} else { let value = (true || true)}

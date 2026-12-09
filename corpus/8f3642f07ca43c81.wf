@@ -1,0 +1,2 @@
+// Lines: 15.13% (3638/24050) Regions: 25.93%
+a = 1; b = 1; value = 0; a += a; if (((4 | 4) != (10 - 7))) { function step(x, y) { y *= 0; return (1 + x) } step(-(-0), (10 & 3)) }; (-(42) + (b | 255))

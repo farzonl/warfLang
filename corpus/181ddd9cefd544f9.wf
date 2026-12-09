@@ -1,0 +1,2 @@
+// Lines: 28.10% (1413/5028) Regions: 30.53%
+a = 5; b = 3; value = 0; function step(x: int, y: int): int { c = 0; while (c < 2) { y /= 5; c += 1 }; return (y -= 0) } step((0 + 1), ~0); function baz(x: int, y: int): int { for (index = 0; index < 4; index += 1) { y &= 3 }; return (y ^= (y = -255)) } baz(+(42), -0); function abs(x: int, y: int): int { x /= (y - x); return 42 } abs(+3, -(7)); a

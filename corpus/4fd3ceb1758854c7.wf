@@ -1,0 +1,2 @@
+// Lines: 19.23% (967/5028) Regions: 22.30%
+a = 5; b = 4; value = 0; b &= - ((value | value)); z += 1) { value += 42}

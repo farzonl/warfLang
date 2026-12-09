@@ -1,0 +1,3 @@
+// Lines: 20.23% (1017/5028) Regions: 23.29%
+a = 5; b = 4; value = 0; b &= - ((value | value)); b = (4 / (7 - 4 //
+)); b = 1; value = 0; { b -= 3}; index += 1}; b ^= + (b); 42
