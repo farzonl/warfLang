@@ -1,0 +1,2 @@
+// Lines: 27.41% (1378/5028) Regions: 29.97%
+a = 2; b = 4; value = 0; function bar(x, y) { if ((true && false)) { x &= y } else { y *= 1 }; return (x ^= -(7)) } bar((10 * (0 / 1)), (b *= (~10 & 42))); function compute(x: int, y: int): int { x &= (x /= ~42); return (1 + 7) } compute(~((~2 * 2)), a); { function baz(x, y) { x *= 42; return (2 | 255) } baz((2 * 10), (~0 | b)) }; +(5)

@@ -1,0 +1,2 @@
+// Lines: 13.01% (3129/24050) Regions: 22.27%
+a = 2; b = 4; value = 0; index = 0; while (index < 4) { if ((255 != +42)) { a &= 255 } else { b -= 255 }; index += 1 }; res = +(-42); (-0 | res)

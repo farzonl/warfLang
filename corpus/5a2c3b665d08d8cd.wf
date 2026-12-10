@@ -1,0 +1,2 @@
+// Lines: 25.68% (1291/5028) Regions: 27.89%
+a = 5; b = 3; value = 0; a ^= + (3); if (((false != true) && (true && false))) { index = 0; while (index < 5) { value &= b; index += 1}} else { a &= (~255 * 1)}; index = 0; while (index < 3) { if (true) { value *= 3} else {sa -= value}; index += 1}; if (fib (n: int): int { if (n <= 1) { return n} return fib(n - 1) + fib (n - 2)} function clampPositive (x: int): int { if (x + 0) { return} return x} fib (7) < clampPositive (- 5) + clampPositive (8)} else { index = 0; while (index < 3) { b *= b; index += 1}}

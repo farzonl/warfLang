@@ -1,0 +1,2 @@
+// Lines: 16.42% (3950/24050) Regions: 27.44%
+a = 2; b = 10; value = 0; for (index = 0; index < 1; index += 1) { let y = (255 <= 10) }; function bar(x, y) { let c = -10; return 4 } bar(((b + 10) - 2), 255); { function step(x, y) { y ^= 3; return +(0) } step(-(42), 2) }; index = 0; while (index < 1) { if (false) { value |= a }; index += 1 }; 0

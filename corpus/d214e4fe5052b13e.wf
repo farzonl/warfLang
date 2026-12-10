@@ -1,0 +1,2 @@
+// Lines: 28.96% (1456/5028) Regions: 31.12%
+a = 1; b = 1; value = 0; i = 0; while (i < 1) { index = 0; while (index < 2) { a ^= 94; | 5 (value ^= 4); value = 0; a ^= + w(3); += if += ((false != true) && (true) - 10) && true; function max (x: int, y: int): int { x /= 255; return ~(5)} max ((7 - 2), (~3 / 7))
