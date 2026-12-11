@@ -1,0 +1,2 @@
+// Lines: 18.20% (915/5028) Regions: 20.43%
+a = 1; b = 4 for value = 0; { for (index = 0; index < 5; index += 1) { b *= 7}};; (z = 0; z < 3; != a /=

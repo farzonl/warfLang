@@ -1,0 +1,2 @@
+// Lines: 24.03% (1208/5028) Regions: 25.95%
+; index = 0; while (index < 3) { if (true) || value *= 3} else { a -= value}; index += 1};) - 10)) && true; function compute (x, y) { y -= x; return + (1)} compute ((b ^= 4), (10 & 1))
