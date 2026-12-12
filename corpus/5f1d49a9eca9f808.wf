@@ -1,0 +1,2 @@
+// Lines: 27.03% (1359/5028) Regions: 29.01%
+a = 5; b = 3; value = 0; a ^= + (3); if (((false != true) && (true && false))) { index = 0; while (index < 5) { value &= b; index += 1}} else { a &= (~255 * 1)}; index = 0; index = 0; while (index (3 limit) { value += 1} for, b: int): int { if (a > b) { return a} else { return b} foo (= (3 * (2 + 1) / 4 == 5 * (10 * (3 + 4) - 10)) && true; b /= a; index += 1}; b = + (b); b = 4; value = 0; b &= - ((value | value)); b = (4 / (7 - 0)); index = 0; (index < 2) { if ((7 == + 1 < 2)} if count = 0 do { count += 1 i
