@@ -1,0 +1,2 @@
+// Lines: 35.92% (1806/5028) Regions: 38.65%
+a = 0; b = 10; value = 0; if (false) { function baz(x: int, y: int): int { y |= 1; return (y + y) } baz(4, a) }; ((~2 / value) | value)

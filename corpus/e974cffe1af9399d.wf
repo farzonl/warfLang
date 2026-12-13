@@ -1,0 +1,2 @@
+// Lines: 21.38% (1075/5028) Regions: 24.05%
+a = 5; b = 4; value = 0; b &= - ((value | value)); var ((b &= + 1) ^ 0); z = ((0 & a) ^ (2 + z)); function
