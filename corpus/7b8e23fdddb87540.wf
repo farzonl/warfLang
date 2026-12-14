@@ -1,0 +1,2 @@
+// Lines: 40.33% (2028/5028) Regions: 42.07%
+a = 0; b = 3; value = 0; function abs(x: int, y: int): int { y &= -(3); return (+(y) - +(~255)) } abs(value, ((1 - 1) / +(42))); let z = (-(a) & 42); b ^= 2; c = 0; while (c < 3) { c = 0; while (c < 3) { a -= 10; c += 1 }; c += 1 }; ((255 / ~1) / value)

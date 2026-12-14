@@ -1,0 +1,2 @@
+// Lines: 24.90% (1252/5028) Regions: 26.58%
+a = 5; b = 4; value = 0 let b &= - ((value | value)); b = (4 / (7 - 0)); index = 0; (index < 2) { if ((7 == + 1)) { a *= a} else { b -= 3}; index += 1}; index = 0; while (index < 3) { if (true) != a /=

@@ -1,0 +1,2 @@
+// Lines: 29.97% (1507/5028) Regions: 31.91%
+a = 5; b = 3 value = 0; for (z = 0; z < 2; z += 1) { a *= (7 * 2)}; if (((true || true) != (true || false))) { function abs (x: int, y: int): int { x = x; return (1 / - 255)} abs (3, + 4)} else { for (z = 0; z < 5; z += 1) { value -= 42}}; if (((4 ^ ~42) < 2)) { for (z = 0; z < 2; z += 1) { b -= 4}}; a &= ~false 3
