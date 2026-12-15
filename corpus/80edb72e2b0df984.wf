@@ -1,0 +1,2 @@
+// Lines: 27.90% (1403/5028) Regions: 29.80%
+if (((true || false) == !(true))) { a = 1; b = 1; value = 0; += if += ((false != true) && (true) - 10) && true; function max (x: int, y: int): int { x /= 255; return ~(5)} max ((7 - 2), (~3 / 7))} else { a |= (42 ^ 0)}; if ((false && true)) { value |= 0} else { value *= 42}

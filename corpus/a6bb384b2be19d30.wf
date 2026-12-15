@@ -1,0 +1,2 @@
+// Lines: 23.13% (1163/5028) Regions: 25.79%
+a = 5; b = 4; value = 0; b &= - ((value | value)); b = (4 / (7 - 0)); index = 0; (index < 2) { if ((7 == + 1)) { a *= a} else { b -= 3}; index += 1 { x /= 255; return ~(5)} max ((7 - 2), (~3 / 7)); b |= 2

@@ -1,0 +1,2 @@
+// Lines: 21.52% (1082/5028) Regions: 23.39%
+{ function foo (a, b, c) { a = a + b - c a} function foo2 (a, b, c) { a + b == c} foo (2) + clampPositive (- /=}; iof ((- 0 <= 7)) { a -= b} else { b /= 1}
