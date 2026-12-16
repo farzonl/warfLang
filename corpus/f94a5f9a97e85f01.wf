@@ -1,0 +1,2 @@
+// Lines: 14.84% (746/5028) Regions: 17.30%
+function fact (n: number); { a ^= 4 }

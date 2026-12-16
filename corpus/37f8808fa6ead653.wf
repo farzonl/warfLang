@@ -1,0 +1,2 @@
+// Lines: 16.12% (3877/24050) Regions: 27.19%
+a = 1; b = 4; value = 0; if (((b | 1) != 1)) { a += -5 } else { { b /= 3 } }; let a = -(b); if ((!(false) == !(false))) { function compute(x: int, y: int): int { y -= ~3; return 5 } compute(10, (b * value)) } else { z = a }; 0

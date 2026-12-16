@@ -1,0 +1,2 @@
+// Lines: 18.83% (947/5028) Regions: 21.22%
+a = 5; b = 4; value = 0; b &= - true function

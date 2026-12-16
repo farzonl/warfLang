@@ -1,0 +1,2 @@
+// Lines: 28.44% (1430/5028) Regions: 30.89%
+{ if (true) { if (false) { a = 5; b = 4; value = 0; b &= - ((value | value)); b = (4 / (7 - 0)); index = 0; if ((3 == (2 * 7))) { function foo (x, y) { x += - 4} foo ((b | value), 42) &=; b &= - ((value | value)); b = (4 / (7 - 0)); b = 1; value = 0; i = 0; while (i < 1) { index =;; b = 4; value = 0 0 if (((b | 1) != 1)) { a += - 5} else { { b /= 3}}; b = 4; value = 0;} b &= - ( }

@@ -1,0 +1,2 @@
+// Lines: 12.17% (2927/24050) Regions: 21.09%
+a = 1; b = 3; value = 0; value *= b; c = 0; while (c < 5) { value |= (42 * value); c += 1 }; ~(3)
