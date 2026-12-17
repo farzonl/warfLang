@@ -1,0 +1,2 @@
+// Lines: 11.76% (2828/24050) Regions: 20.20%
+a = 2; b = 3; value = 0; a /= 2; if (true) { if (true) { value = 255 } }; +(~(7))

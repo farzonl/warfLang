@@ -1,0 +1,2 @@
+// Lines: 15.22% (3660/24050) Regions: 25.84%
+a = 1; b = 3; value = 0; a &= (-1 ^ ~42); function abs(x: int, y: int): int { for (index = 0; index < 4; index += 1) { y -= ~0 }; return y } abs(7, a); res = -(10); 0

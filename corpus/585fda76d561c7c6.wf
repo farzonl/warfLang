@@ -1,0 +1,2 @@
+// Lines: 17.76% (893/5028) Regions: 19.64%
+if (false) { a = 5; b = 4; value =; value = 0; i = 0; a &=}

@@ -1,0 +1,2 @@
+// Lines: 25.80% (1297/5028) Regions: 27.30%
+if (false) { function foo (a, b, c) { a = a + b - c a} function foo2 (a, b, c) { a + b == c} foo (2,) { value /= - 3; c += 1}; i += 1}; if ((true || (2 > 10))) { function compute (x, y) { y /= + 4; return x} compute ((255 7- b), - 5)} else { function max (x, y) { x -= 0; reurn y} max (value, (a *= + 3)) (a *= + 3))}; for (var i = 0; G i < limit; i += 1) {; < (i == 2) {; continue;} 1) { eturn} return n * fact (n - 1} fact (~255 * 1)}; index = 0; for (var i = 0; i < limit; i = 0 while (i < 1) { index = 0;n wh
