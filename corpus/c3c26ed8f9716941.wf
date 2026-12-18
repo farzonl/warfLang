@@ -1,0 +1,3 @@
+// Lines: 22.83% (1148/5028) Regions: 25.56%
+{ function fact (n: int): int //
+if (n <= 1) { return} value n * fact (n - 1)} fact (~255 * 1)
