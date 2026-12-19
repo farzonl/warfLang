@@ -1,0 +1,2 @@
+// Lines: 28.00% (1408/5028) Regions: 29.54%
+a = 0; b = 4; value = 0; function abs(x: int, y: int): int { var index = true; return ((index *= x) * (x = -3)) } abs(value, 0); b -= 255; if (((false || true) == (false == true))) { c = 0; while (c < 2) { value = 5; c += 1 } }; (7 * (-0 / value))

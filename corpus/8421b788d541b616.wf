@@ -1,0 +1,2 @@
+// Lines: 14.03% (3375/24050) Regions: 23.57%
+a = 0; b = 1; value = 0; var index = +(b); if (false) { if (!(false)) { index += 3 } else { index *= -3 } } else { for (z = 0; z < 1; z += 1) { index += 255 } }; { index |= (3 ^ 42) }; if (true) { if ((true || true)) { value -= 10 } else { index |= 1 } } else { if ((b < 42)) { a -= a } else { index = 0 } }; ((10 & 255) + (255 | b))

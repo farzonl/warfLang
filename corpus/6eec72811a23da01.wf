@@ -1,0 +1,2 @@
+// Lines: 15.41% (3705/24050) Regions: 26.27%
+a = 1; b = 1; b = 1; value = 0; value -= - (~(value)); if ((+ (255) == value)) { if ((a < 0)) { b += 42} else { value *= 255}} else { if ((1 >= 4)) { b += ~42}}; (~(- 7) | 255); function max (x, y) { x |= 1; return - (255)} max (1, 10)

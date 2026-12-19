@@ -1,0 +1,2 @@
+// Lines: 21.02% (1057/5028) Regions: 24.67%
+a = 1; index = true; 1 / 0

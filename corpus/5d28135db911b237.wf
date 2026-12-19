@@ -1,0 +1,2 @@
+// Lines: 12.74% (3065/24050) Regions: 21.98%
+a = 1; b = 1; value = 0; value -= -(~(value)); if ((+(255) == value)) { if ((a < 0)) { b += 42 } else { value *= 255 } } else { if ((1 >= 4)) { b += ~42 } }; (~(-7) | 255)
