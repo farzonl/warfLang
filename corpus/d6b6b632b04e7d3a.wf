@@ -1,0 +1,2 @@
+// Lines: 29.83% (1500/5028) Regions: 31.84%
+a = 0; b = 3; value = 0; function compute (x: int, y: int): int { for (index = 0; index < 3; index += 1) { x += y}; return (x ^= y)} compute ((value |= (value / 1)), (4 & (b /= 10)) if ((7 == + 1)) { a *= a} else { b -= 3}; index += 1};}; total: i;}; var y = b; value -= ((3 | value) * (7 else { b -= 30; index += 1}; b ^= + index < 2) { if ((7 == + 1)) { a *= a} else { b -= 3}; index += 1}; b ^= + (b); 42} else { function abs (x += int, y: int): int if y = x; return (42 = 0; a ^=
