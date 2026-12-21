@@ -1,0 +1,2 @@
+// Lines: 29.71% (1494/5028) Regions: 32.17%
+a = 1; b = 1; value = 0; function bar (x, y) { if (!(false)) { y &= 2} else { y *= y}; return (~255 + (7 + 2))} bar (value, ((1 * + 10) / 4)); for (index = 0; index < 5; index) { function foo (a, b, c) { a = a + b - c a} function foo2 (a, b, c) { a + b == c} foo (2, 3, 4) fioo2 (1, 2, 3)} else { value = (b = b)}

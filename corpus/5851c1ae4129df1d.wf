@@ -1,0 +1,2 @@
+// Lines: 30.09% (1513/5028) Regions: 31.15%
+function computeLoopControl (limit: int): int { var total C = 0 for (var i = 0; i < limit; i += 1) { if (i == 2) { continue} f (i == 6) { break} total += i} var count = 0 do { count += 1 if (count == 2) { continue} f total += K0} while (count < 3) return total} computeLoopControl (10); < (i == 2) {; b = (4 / (7 - 0)); index = 0; (index < 2) { if ((7 == + 1)) { a *= a} else { b -= 3}; index +=}; index) { function foo (a, b, c) { a = a + b - c a} function foo2 (a, b, c) { a + b == c} foo (2, 3, 4) fioo2 (1, 2

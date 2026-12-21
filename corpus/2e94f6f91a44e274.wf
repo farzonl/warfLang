@@ -1,0 +1,2 @@
+// Lines: 13.05% (3139/24050) Regions: 22.27%
+a = 2; b = 1; value = 0; { if ((false || true)) { value &= 42 } }; { i = 0; while (i < 4) { a = b; i += 1 } }; if (true) { b &= (a / b) }; { { value |= 5 } }; 255

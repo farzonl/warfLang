@@ -1,0 +1,12 @@
+// Lines: 25.04% (1259/5028) Regions: 27.63%
+if (false) { function foo(a,b,c) { 
+    a = a + b - c
+    a
+ }
+
+ function foo2(a,b,c) {
+    a + b == c
+ }
+
+foo(2,3,4)
+fioo2(1,2,3) } else { value = (b = b) }

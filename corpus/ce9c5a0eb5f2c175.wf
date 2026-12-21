@@ -1,0 +1,2 @@
+// Lines: 13.17% (3168/24050) Regions: 22.43%
+a = 1; b = 3; value = 0; var index = +3; for (z = 0; z < 4; z += 1) { x = 5 }; ((value ^ value) / (4 ^ 0))

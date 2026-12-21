@@ -1,0 +1,2 @@
+// Lines: 30.77% (1547/5028) Regions: 32.57%
+a = 1; b = 1; value = 0; function bar(x, y) { if (!(false)) { y &= 2 } else { y *= y }; return (~255 + (7 + 2)) } bar(value, ((1 * +10) / 4)); for (index = 0; index < 5; index += 1) { function max(x: int, y: int): int { x |= 42; return (x -= y) } max((value /= 4), (b /= 1)) }; if (((-255 != value) != (7 == 42))) { if ((10 == 42)) { value -= 10 } else { value = a } } else { c = 0; while (c < 3) { b += a; c += 1 } }; 0
