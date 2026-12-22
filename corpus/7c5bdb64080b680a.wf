@@ -1,0 +1,2 @@
+// Lines: 26.75% (1345/5028) Regions: 28.75%
+a = 2; b = 10; value = 0; if (false) { let c = ~(-5) }; function bar(x: int, y: int): int { var x = (y != 7); return (x |= (y *= 2)) } bar(((b |= +7) ^ (b ^ -1)), 7); (value -= 0)

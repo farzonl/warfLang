@@ -1,0 +1,2 @@
+// Lines: 30.71% (1544/5028) Regions: 32.57%
+{ a = 5; b = 4; value = 0; b &= - ((value | value)); b = (4 / (7 - 0)); index = 0; (index < 2) { value = 0;}; var count = 0; do {; (4 / (7 - 0)); index = 0; (index < 2) { value = 0;}; var count = 0; do {; index = 0; while (index < 3) { if (true) { value *= 3} else { a -= value}; index += 1 break; if ((3 == (2 * 7))) { function foo (x, y) { x += - 4; return (42 - 4)} foo ((b | value), 42)}; value; c = 0; while (c < 1) { value |= 42; c += 1}

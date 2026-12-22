@@ -1,0 +1,2 @@
+// Lines: 19.55% (983/5028) Regions: 22.34%
+a = 5; b = 3; value = 0; a &= 255; c = 0; while (c < 3) { c = (42 & a); c += 1 }; (b += (value / a))

@@ -1,0 +1,2 @@
+// Lines: 13.24% (3185/24050) Regions: 23.16%
+a = value = 0; value = 0; 42; function step (x: int, y: int): int { y *= x; return (y & ~255)} step (4, (5 ^ 5))

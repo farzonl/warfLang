@@ -1,0 +1,2 @@
+// Lines: 26.73% (1344/5028) Regions: 28.82%
+a = 5; b = 4; value = 0; b &= - ((value | value));; = (4 / (7 - 0)); index = 0; (index < 2) { if ((7 == + 1)) { a *= a} else { b -= 3}; index += 1}; b ^= 5; b = 4; value = 0; b &= - ((value | value)); b = (4 / (7 - 0)); index = 0; (index < 2) { value = 0; if (false) { let &= b ^=; index += 1} P else { a &= (~255 * 1)}; index = 0 b i = 0; function bar (x: int, y: int): int y var x = (y; for (z = 0; z < 2; let res = !(- true); + (+ (1)); function pair (a: int, b: int): int { return a +
