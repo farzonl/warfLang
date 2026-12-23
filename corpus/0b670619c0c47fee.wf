@@ -1,0 +1,2 @@
+// Lines: 20.98% (1055/5028) Regions: 23.68%
+function foo (a, b) { a a b} foo (10, 11) function bar (a, b) { == < b} bar (9, 10) function bz (a, b { a > b} baz (8, 11)

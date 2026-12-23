@@ -1,2 +1,2 @@
-// Lines: 20.83% (846/4061) Regions: 23.95%
+// Lines: 18.34% (922/5028) Regions: 21.15%
 function inc(x: int): int { return x + 1 } inc(true)
