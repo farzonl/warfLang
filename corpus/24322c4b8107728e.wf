@@ -1,0 +1,2 @@
+// Lines: 13.49% (3245/24050) Regions: 22.90%
+a = 5; b = 4; value = 0; b &= - ((value | value)); value = 0; y = 3; index = 0; while (index < b) { a /= (a | 4); index += 1}; ((2 & 5) * - (y)); for (z = 0; z < 5; z += 1) { a += value}

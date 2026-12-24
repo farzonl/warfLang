@@ -1,0 +1,2 @@
+// Lines: 16.54% (3978/24050) Regions: 27.80%
+a = 0; b = 4; value = 0; { value += 10 }; if ((+(a) == +(5))) { for (z = 0; z < 5; z += 1) { b ^= 4 } } else { if (true) { b &= value } else { value += 10 } }; { { b |= 3 } }; function max(x: int, y: int): int { if ((10 > 42)) { y &= y }; return (255 + (~255 / -42)) } max(7, 1); ((+5 - b) ^ ~(a))

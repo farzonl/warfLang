@@ -1,0 +1,2 @@
+// Lines: 15.23% (3662/24050) Regions: 25.81%
+a = 1; b = 4; value = 0; { function bar(x, y) { x *= x; return x } bar(1, ~(2)) }; for (z = 0; z < 5; z += 1) { z = !(true) }; (42 & (~1 | a))
