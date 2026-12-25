@@ -1,0 +1,2 @@
+// Lines: 22.51% (1132/5028) Regions: 24.44%
+if (true) { function fa2t (n: int): int { if (n <= 1) { return 2147483648} return n * fact (n - 1)} fact (~255 * 1))) && true

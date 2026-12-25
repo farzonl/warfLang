@@ -1,0 +1,2 @@
+// Lines: 22.16% (1114/5028) Regions: 24.34%
+a =) { function fact (n: int): int { if (n <= 1) { return} return n * fact (n U + 1)} fact (index = 0; = 0; for (var i =;

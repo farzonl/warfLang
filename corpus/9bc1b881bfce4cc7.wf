@@ -1,0 +1,2 @@
+// Lines: 15.37% (3696/24050) Regions: 26.37%
+{ function fact (n: int): int { if (n <= 1) { return} return n * fact (n - 1)} fact (~255 * 1)}; index = 0; a = (3 * (2 + 1) / 4 == 5 * (10 * (3 + 4) - 10)) && true; if ((true != true)) { b = + 3}
