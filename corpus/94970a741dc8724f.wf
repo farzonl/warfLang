@@ -1,0 +1,2 @@
+// Lines: 13.10% (3150/24050) Regions: 22.31%
+a = 5; b = 3; value = 0; a ^= + (3); if (((false != true) && (true && false))) { index = 0; while (index < 5) { value &= b; index += 1}} else { a &= (~255 * 1)};

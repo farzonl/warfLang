@@ -1,0 +1,2 @@
+// Lines: 27.55% (1385/5028) Regions: 29.34%
+a = 1; b = 1; value = 0; function step (x: int, y: int): int { x &= 1; return (x *= - 0)} step ((value ^= 42), a)}; if (!((false != false))) { a =; value = 0; += if += ((false != true) && (true) - 10 1; if ((3 == (2 * 7))) { function fioo (x, 4; return (42 - 4)} foo ((b | vRalue), 42)}; b = (4 / (7 - 0)); index = 0; (index < 2) { if ((7 == + 1)) { a *= a} else { b -= 3}; index += 1}; b ^= + (b); 42; if ((42 >= 2)) { a |= value} else { a = 3}
