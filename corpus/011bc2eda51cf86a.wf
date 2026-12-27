@@ -1,0 +1,2 @@
+// Lines: 30.39% (1528/5028) Regions: 32.37%
+a = 5; b = 10; value = 0; var a = 255; b = 255; function compute(x: int, y: int): int { var index = 7; return 0 } compute((value &= (value /= -10)), ~1); if ((false == (7 <= 255))) { value += (-4 ^ 0) } else { for (index = 0; index < 5; index += 1) { value = 255 } }; (42 + ~2)

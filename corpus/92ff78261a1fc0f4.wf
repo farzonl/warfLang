@@ -1,0 +1,2 @@
+// Lines: 28.98% (1457/5028) Regions: 30.43%
+a = 2; b = 10; value = 0; let _a = +3; if (!(false)) { function foo(x: int, y: int): int { x ^= +0; return (255 - 42) } foo((value ^= 5), b) } else { for (z = 0; z < 2; z += 1) { value /= 5 } }; if (false) { a ^= +(1) }; (+(~0) ^ 1)
