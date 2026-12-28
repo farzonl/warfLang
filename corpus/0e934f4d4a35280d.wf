@@ -1,0 +1,2 @@
+// Lines: 26.81% (1348/5028) Regions: 28.95%
+a = 2; b = 4; b = 4; value = 0; for (z = 0; z < 5; z += 1) { if ((false == true)) { value = 5} else { b /= 1}}; return 7} foo ((42 ^ (value / b)), (- (255) / (value ^= - 42) for); b = 4; value = 0; b &= - ((value | value)); b = (4 / (- 0)); index = 0; b2 = false; (b1 && !b2) || (1 < 2 && 3 >= 3) != false

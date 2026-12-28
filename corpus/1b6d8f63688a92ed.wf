@@ -1,0 +1,2 @@
+// Lines: 28.36% (1426/5028) Regions: 30.10%
+if ((10 > -2)) { if ((+255 <= 0)) { a = 5; b = 4; value = 0; for (z = 0; z < 5; z += 1) { if ((false == true)) { value = 5} else { b /= 1}}; return 7} foo ((42 ^ (value / b)), (- (255) / (value ^= - 42) for); |= (value ^= 4); computeLoopControl n: int): int { if (n <= 1) { return; c = 0; b =) } else { var _a = (4 >= a) } } else { function bar(x: int, y: int): int { x -= 5; return 42 } bar(0, (b *= 255)) }

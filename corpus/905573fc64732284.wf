@@ -1,0 +1,2 @@
+// Lines: 16.65% (4005/24050) Regions: 27.88%
+a = 0; b = 4; value = 0; function abs(x, y) { for (index = 0; index < 1; index += 1) { y /= 1 }; return (x + +(4)) } abs(-((-3 | 0)), (2 / b)); if (false) { var res = false } else { b &= (a | 1) }; let z = (255 > -(-10)); if ((10 >= 42)) { { a /= 5 } } else { b += +(2) }; b

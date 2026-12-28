@@ -1,0 +1,2 @@
+// Lines: 15.78% (3794/24050) Regions: 26.76%
+a = 1; b = 1; value = 0; function step(x, y) { y /= (10 + 2); return +5 } step(255, -42); if (false) { var x = ~(5) } else { n = true }; if (((false == false) && !(true))) { function step(x: int, y: int): int { x += 255; return -(-42) } step(5, 2) }; +4
