@@ -1,0 +1,2 @@
+// Lines: 28.74% (1445/5028) Regions: 31.18%
+a = 5; b = 3; value = 0; function max(x, y) { let y = (2 + 0); return (255 & (y /= y)) } max(+((2 - a)), +((a | a))); a /= ((+2 / a) + (a -= 2)); if ((false == false)) { value ^= (b /= 1) } else { function step(x: int, y: int): int { x += x; return x } step((42 & 0), 0) }; b += b; +((b += 0))

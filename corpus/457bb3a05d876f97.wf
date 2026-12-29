@@ -1,0 +1,2 @@
+// Lines: 28.20% (1418/5028) Regions: 30.10%
+a = 2; b = 1; value = 0; let value = +((7 + 5)); if (((~2 == -5) == true)) { value = 10 } else { value += -(255) }; let n = ((value * 0) / value); function abs(x: int, y: int): int { y |= +(y); return y } abs(((a ^= 42) & 3), +4); ((value | 7) ^ 1)
