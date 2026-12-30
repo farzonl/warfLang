@@ -1,0 +1,2 @@
+// Lines: 18.60% (935/5028) Regions: 22.01%
+a = 5; b = 4; value = 0; b &= - ((value | value)); b = (4 / (7 - 0) != a /=

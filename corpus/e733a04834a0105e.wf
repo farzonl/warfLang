@@ -1,0 +1,2 @@
+// Lines: 24.24% (1219/5028) Regions: 26.22%
+a = 0; b = 3; value = 0; let b = b; if (((false || false) != (~7 > a))) { b += +(+10) }; let z = ((7 ^ 42) / (a | 2)); index = 0; while (index < 5) { a &= (b ^= 3); index += 1 }; ((10 | 3) & (b & 3))

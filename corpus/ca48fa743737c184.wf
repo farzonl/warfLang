@@ -1,0 +1,2 @@
+// Lines: 15.71% (3778/24050) Regions: 26.60%
+a = 1; b = 3; value = 0; let z = ((42 >= 5) != !(false)); function abs(x, y) { if (true) { y /= x } else { y &= 2 }; return 0 } abs(4, 2); a += ((value | 4) - 10); 255

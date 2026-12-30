@@ -1,0 +1,2 @@
+// Lines: 23.03% (1158/5028) Regions: 25.53%
+a = 1; b = 3; value = 0; function compute(x, y) { y |= 7; return -((y *= 10)) } compute(+((b &= a)), -5); a
