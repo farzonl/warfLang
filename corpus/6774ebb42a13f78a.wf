@@ -1,0 +1,2 @@
+// Lines: 19.45% (978/5028) Regions: 21.48%
+if (((255 - 1) >= (x += 7))) { a = 5; if (!((true && true))) { { b *= 10 } }; for (index = 0; index < 4; index += 1) { value = +(a) }; a } else { for (index = 0; index < 2; index += 1) { a &= 4 } }; for (index = 0; index < 5; index += 1) { value += 5 }

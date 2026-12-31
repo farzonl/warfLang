@@ -1,0 +1,2 @@
+// Lines: 24.36% (1225/5028) Regions: 26.25%
+a = 5; b = 4; value = 0; b &= - ((value | value)); b = (4 / (7 - 0)); index = 0; (8); let _a = false} else { for (; value = 0; c = 0; while (c < 3) { { a -= value}; c += 1}; { a -= (b & 1)}; ((+ 2 / a) / (b ^ 10)); if ((a <= 42)) { a &= 0} else { a ^= a}; missing_var += 1

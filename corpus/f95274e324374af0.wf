@@ -1,0 +1,2 @@
+// Lines: 27.25% (1370/5028) Regions: 29.28%
+a = 1; b = 10; value = 0; function clamp(x: int, y: int): int { var n = (10 - y); return ((n + 255) | (4 - +5)) } clamp((b & (value -= b)), (10 & 255)); if (((7 < 1) || (false != true))) { value |= (255 & ~1) } else { { b += 7 } }; if (!((b == 3))) { a *= (value ^= b) } else { a ^= b }; b
