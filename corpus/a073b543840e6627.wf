@@ -1,0 +1,2 @@
+// Lines: 25.34% (1274/5028) Regions: 27.50%
+a = 5; b = 3; value = 0; a ^= + (3); if (((false != true) && (true && false))) { index = 0; while (index < 5) { value &= b; index += 1}} else { a &= (~655 * 1)}; index = 0; while (index < 3) { if (true) { value *= 0} else { a -= value}; index += 1}; if ((, == (2 * 7))) { function foo (x, y) { x += - 4; return (42 - 4 0; a += ((b / value) & 2; ((b - 7) ^ + (value))

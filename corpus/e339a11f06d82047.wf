@@ -1,0 +1,2 @@
+// Lines: 14.63% (3518/24050) Regions: 25.19%
+a = 5; b = 1; value = 0; i = 0; while (i < 5) { function max(x, y) { x *= 1; return 255 } max(4, (+4 + 10)); i += 1 }; n = a; 5

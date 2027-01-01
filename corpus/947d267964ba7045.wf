@@ -1,0 +1,2 @@
+// Lines: 15.85% (3812/24050) Regions: 26.77%
+a = 1; b = 1; value = 0; { a = (5 - 3) }; index = 0; while (index < 1) { index = 0; while (index < 1) { a += 7; index += 1 }; index += 1 }; if (!(true)) { a += +(3) } else { function baz(x: int, y: int): int { x &= 5; return (42 * y) } baz((3 - b), value) }; (~42 | (1 | 3))

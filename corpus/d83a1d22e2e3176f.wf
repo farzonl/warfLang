@@ -1,0 +1,2 @@
+// Lines: 21.48% (1080/5028) Regions: 23.26%
+a = 5; b = 4; value = 0; b &= for (var i = 0; i < limit; i += 1) {; < (i == 2) { { value *= 3} else { a -= value (index < 2) { a ^= ~4; index += 1}; i += 1}; if (!((true && true)) < 2) { a ^= ~4; index += 1}; i += 1}; if (!(true value && true))) { { b *= 10}}; i += 1}; if (!((true && true index)) { { b *= 10}}; for (index = 0; index < 4; index += 1) { value = + a ^= + (3); if (((false != true) && (true && false))) { index = 0; while (index < 5) { value &= b; in
