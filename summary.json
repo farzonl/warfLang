@@ -1,18 +1,18 @@
 {
   "mode": "corpus",
   "total_runs": 423,
-  "corpus_size": 2193,
+  "corpus_size": 2218,
   "findings_count": 0,
   "cumulative_coverage": {
-    "lines_covered": 4662,
+    "lines_covered": 4582,
     "lines_total": 24050,
-    "lines_percent": 19.384615384615383,
-    "regions_covered": 3064,
+    "lines_percent": 19.051975051975052,
+    "regions_covered": 3017,
     "regions_total": 9764,
-    "regions_percent": 31.380581728799672,
-    "branches_covered": 1860,
+    "regions_percent": 30.89922163047931,
+    "branches_covered": 1824,
     "branches_total": 3843,
-    "branches_percent": 48.39968774395004
+    "branches_percent": 47.46291959406714
   },
   "best_single_program": "function fact (n: int): int { if (n <= 1) { return} return n * fact (n - 1)} fact (~255 * 1)}; index = 0; for (var i = 0; b = (4 / (7 - 0)); { (i} e - lse a &= (~255 * 1)}; index = 0; while (index < 3 ~{ if (true) { value return x;}; break;}; total += i;}; var y = b; value -= ((3 | value) * (7 else { b -= 30; index += 1}; b ^= + index < 2) { if ((7 == + 1)) { a *= a} else { b -= 3}; index += 1}; b ^= + (b); 42} else { function abs (x: int, y: int): int if y = x; return (42 = 0; a ^=",
   "best_single_coverage_percent": 30.787589498806682,

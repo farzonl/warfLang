@@ -1,0 +1,2 @@
+// Lines: 25.84% (1299/5028) Regions: 27.80%
+if (((7 < 2) == !(true))) { a = 5; b = 3; value = 0; a ^= + (3); if (((false != true) && (true && false))) { index = 0; while (index < 5) { value &= b; index += 1}} else { a &= (~255 * 1)}; index = 0; while (index, b: int): int { if (a > b) { return a} else { return b}} foo (10, 20); { a /= 1}; for (z = 0; z < 3; z += 1) { value |= 4 } } else { let n = (7 & 42) }

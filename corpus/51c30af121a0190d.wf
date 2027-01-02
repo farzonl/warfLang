@@ -1,0 +1,2 @@
+// Lines: 24.28% (1221/5028) Regions: 25.69%
+if ((false || (false || false) |=) { a = 5; b = 3; value =)} else { let value = (b * value)}; 2) 9) { if ((true || false)) { value *= 255} else { value = 7}} else { if ((b < 2)) { b += 3} else { b = 1}}; for (index = 0; index < 3; index += 1) { index = 0; index < 2; index += 1) { b /= 4}} else { let a = (b -= 5)}; i = += 3} elseR { b = 1}}; for (index = 0; index < 3; index += 1) { index = 0; index < 2; index += 1) { b /= 4}} else { let a = (b -= 5)}; i = 0; while (i < 3) { a -= + 42; ig += 1}; function inc;

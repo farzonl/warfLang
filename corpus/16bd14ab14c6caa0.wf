@@ -1,0 +1,2 @@
+// Lines: 26.61% (1338/5028) Regions: 29.01%
+a = 1; b = 4; value = 0; if ((1 <= (b / b))) { if ((a < b)) { value /= -3 } else { a -= -2 } } else { { b = -7 } }; function clamp(x: int, y: int): int { index = 0; while (index < 5) { x = +1; index += 1 }; return (~4 ^ (10 - ~10)) } clamp((b -= 2), ((value + ~5) - value)); (-3 & value)
